@@ -1,4 +1,4 @@
-This is the beta roadmap of features we're working on, what stage they're in, and when they are complete.
+This is the roadmap of features we're working on, what stage they're in, and when they are complete.
 
 For features under consideration, we are currently gathering more information and feedback. 
 
