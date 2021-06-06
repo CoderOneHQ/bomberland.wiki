@@ -14,4 +14,6 @@ For features under consideration, we are currently gathering more information an
 
 * Resource gathering & allocation 
 * Mixed strategy 
+* Progression trees 
+* Rubber banding 
 
