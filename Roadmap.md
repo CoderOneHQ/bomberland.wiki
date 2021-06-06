@@ -8,8 +8,7 @@ For features under consideration, we are currently gathering more information an
 | unchecked box | work started  |
 | checked box | work complete  |
 | bullet point | under consideration |
-
-## Road Map
+***
 - [ ] Multiple Units 
 - [ ] Fog of War 
 
