@@ -13,6 +13,6 @@ For features under consideration, we are currently gathering more information an
 - [ ] Fog of War 
 
 * Resource gathering & allocation 
-* Mixed strategy (paper/scissors/rock) 
+* Mixed strategy (rock/paper/scissors triangle) 
 * Progression trees 
 
