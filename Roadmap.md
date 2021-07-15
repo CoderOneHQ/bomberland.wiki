@@ -9,7 +9,7 @@ For features under consideration, we are currently gathering more information an
 | checked box | work complete  |
 | bullet point | under consideration |
 ***
-- [ ] Multiple Units 
+- [x] Multiple Units 
 - [ ] Fog of War 
 
 * Resource gathering & allocation 
